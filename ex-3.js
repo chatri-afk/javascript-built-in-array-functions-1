@@ -8,9 +8,12 @@ const todos = [
 
 function getTodoTopics(todos) {
   // Start coding here
+   return  todos.map((topicname) => topicname.topic);
+   
 }
 
-getTodoTopics(todos);
+const topic = getTodoTopics(todos);
+console.log(topic)
 
 /* 
 	Output:

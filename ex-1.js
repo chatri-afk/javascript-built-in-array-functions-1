@@ -2,6 +2,7 @@ let words = ["hello", "world"];
 
 function getWordLengths(words) {
   // Start coding here
+    return words.map((number) => number.length )
 }
 
 const result = getWordLengths(words);
