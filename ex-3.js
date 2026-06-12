@@ -8,6 +8,14 @@ const todos = [
 
 function getTodoTopics(todos) {
   // Start coding here
+//   let result = [];
+//   result = todos.map((newTopic) => newTopic.topic)
+//   return console.log(result)
+  
+// }
+
+return console.log(todos.map((newTopic) => newTopic.topic))
+
 }
 
 getTodoTopics(todos);
